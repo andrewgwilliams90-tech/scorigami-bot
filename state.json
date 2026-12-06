@@ -1,6 +1,12 @@
 {
-  "last_date": "2026-12-03",
+  "last_date": "2026-12-06",
   "last_date_game_ids": [
-    "2026_13_KC_LA"
+    "2026_13_CIN_CLE",
+    "2026_13_DET_ATL",
+    "2026_13_GB_NO",
+    "2026_13_JAX_CHI",
+    "2026_13_LAC_TB",
+    "2026_13_SF_NYG",
+    "2026_13_WAS_TEN"
   ]
 }
