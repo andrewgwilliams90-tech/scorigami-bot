@@ -1,6 +1,14 @@
 {
-  "last_date": "2026-12-10",
+  "last_date": "2026-12-13",
   "last_date_game_ids": [
-    "2026_14_MIN_NE"
+    "2026_14_ATL_CLE",
+    "2026_14_CHI_MIA",
+    "2026_14_DEN_NYJ",
+    "2026_14_HOU_WAS",
+    "2026_14_IND_PHI",
+    "2026_14_KC_CIN",
+    "2026_14_NO_CAR",
+    "2026_14_TB_BAL",
+    "2026_14_TEN_DET"
   ]
 }
